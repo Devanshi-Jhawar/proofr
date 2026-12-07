@@ -1,0 +1,1372 @@
+{
+  "summary": {
+    "companies_checked": 52,
+    "founders_checked": 108,
+    "verified_valid": 21,
+    "found_public": 4,
+    "gravatar_confirmed": 0,
+    "catch_all_guess": 74,
+    "unknown": 9,
+    "no_mx": 0,
+    "catch_all_domains": 37,
+    "providers": {
+      "Google Workspace": 48,
+      "Microsoft 365": 2,
+      "Zoho Mail": 1,
+      "Other": 1
+    },
+    "runtime_seconds": 620
+  },
+  "report": [
+    {
+      "company": "InferEdge",
+      "domain": "inferedge.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "support@inferedge.com",
+        "sales@inferedge.com",
+        "legal@inferedge.com"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Aditya Mehta",
+          "best": "aditya@inferedge.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Amal Dani",
+          "best": "amal@inferedge.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Omkar Ghaisas",
+          "best": "omkar@inferedge.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "PrimeVault",
+      "domain": "primevault.com",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Prashant Upadhyay",
+          "best": "prashant@primevault.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Vivek Kumar",
+          "best": "vivek@primevault.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "ShortLoop",
+      "domain": "shortloop.dev",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Vishnu Vinjam",
+          "best": "vishnu@shortloop.dev",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Sumit Mulchandani",
+          "best": "sumit@shortloop.dev",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Deepak Thakur",
+          "best": "deepak@shortloop.dev",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "SuperKalam",
+      "domain": "superkalam.com",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "ask@superkalam.com",
+        "hello@superkalam.com"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Vimal Singh Rathore",
+          "best": "vimal@superkalam.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Aseem Gupta",
+          "best": "aseem@superkalam.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Infinity",
+      "domain": "infinityapp.in",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "support@infinityapp.in"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Sourav Choraria",
+          "best": "sourav@infinityapp.in",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Sidharth Choraria",
+          "best": "sidharth@infinityapp.in",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Bolna AI",
+      "domain": "bolna.ai",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Maitreya Wagh",
+          "best": "maitreya@bolna.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Prateek Sachan",
+          "best": "prateek@bolna.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "RamAIn",
+      "domain": "ramain.ai",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "lockdesk@northwind.ramain.ai",
+        "founders@ramain.ai",
+        "security@ramain.ai",
+        "privacy@ramain.ai",
+        "legal@ramain.ai"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Shourya Vir Jain",
+          "best": "shourya@ramain.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Vansh Ramani",
+          "best": "vansh@ramain.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Lab0",
+      "domain": "lab0.ai",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": false,
+      "public_emails": [
+        "founders@lab0.ai"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Onkar Borade",
+          "best": "onkar@lab0.ai",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Lakshya Gupta",
+          "best": "lakshya@lab0.ai",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Sujay Srivastava",
+          "best": "sujay@lab0.ai",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "GoSats",
+      "domain": "gosats.io",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": false,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Mohammed Roshan",
+          "best": "m.roshan@gosats.io",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Roshni Aslam",
+          "best": "roshni@gosats.io",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Landeed",
+      "domain": "landeed.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Sanjay Mandava",
+          "best": "sanjay@landeed.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "J Richards",
+          "best": "j@landeed.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Apollo",
+      "domain": "apollofirst.xyz",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "talent@apollofirst.xyz"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Tanmaay K",
+          "best": "tanmaay@apollofirst.xyz",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "S G",
+          "best": "s@apollofirst.xyz",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "AlgoTest",
+      "domain": "algotest.in",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "support@algotest.in"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Raghav Malik",
+          "best": "raghav@algotest.in",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "SureBright",
+      "domain": "surebright.com",
+      "provider": "Microsoft 365",
+      "mx": "surebright-com.mail.protection.outlook.com",
+      "catch_all": null,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Manish Chauhan",
+          "best": "manish@surebright.com",
+          "status": "unknown",
+          "confidence": 0.15
+        },
+        {
+          "name": "Sanket Munjal",
+          "best": "sanket@surebright.com",
+          "status": "unknown",
+          "confidence": 0.15
+        }
+      ],
+      "smtp_error": null,
+      "blocked": "5.7.1 Service unavailable, Client host [27.4.167.90] blocked using Spamhaus. To request removal from this list see https://www.spamhaus.org/query/ip/27.4.16"
+    },
+    {
+      "company": "FamPay",
+      "domain": "fampay.in",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": false,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Sambhav Jain",
+          "best": "sambhav@fampay.in",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Kush Taneja",
+          "best": "kush@fampay.in",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Weekday",
+      "domain": "weekday.works",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": false,
+      "public_emails": [
+        "founders@weekday.works"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Amit Singh",
+          "best": "amit@weekday.works",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Chetan Dalal",
+          "best": "chetan@weekday.works",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Anubhav Malik",
+          "best": "anubhav@weekday.works",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "BusinessOnBot",
+      "domain": "businessonbot.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Kirushanth Kumar",
+          "best": "kirushanth@businessonbot.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Rivia.AI",
+      "domain": "rivia.ai",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Samay Jain",
+          "best": "samay@rivia.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Neodocs",
+      "domain": "neodocs.in",
+      "provider": "Zoho Mail",
+      "mx": "mx.zoho.in",
+      "catch_all": null,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Nikunj Malpani",
+          "best": "nikunj@neodocs.in",
+          "status": "unknown",
+          "confidence": 0.15
+        },
+        {
+          "name": "Pratik Lodha",
+          "best": "pratik@neodocs.in",
+          "status": "unknown",
+          "confidence": 0.15
+        },
+        {
+          "name": "Anurag Meena",
+          "best": "anurag@neodocs.in",
+          "status": "unknown",
+          "confidence": 0.15
+        }
+      ],
+      "smtp_error": null,
+      "blocked": "5.7.1 Mail rejected by <Zoho Mail> for policy reasons. We generally do not accept email from dynamic IP's as they are typically used to deliver unauthentica"
+    },
+    {
+      "company": "Clinikally",
+      "domain": "clinikally.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": false,
+      "public_emails": [
+        "support@clinikally.com"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Arjun Soin",
+          "best": "arjun@clinikally.com",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "OneFin",
+      "domain": "onefin.in",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Pratish Gandhi",
+          "best": "pratish@onefin.in",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Harshit Vaishnav",
+          "best": "harshit@onefin.in",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "IMT Care",
+      "domain": "imt.care",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "connect@imt.care",
+        "hr@imt.care"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Rachit Puri",
+          "best": "rachit@imt.care",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Kunal Popat",
+          "best": "kunal@imt.care",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Material Depot",
+      "domain": "materialdepot.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "contact@materialdepot.com"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Manish Reddy",
+          "best": "manish@materialdepot.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Sarthak Agrawal",
+          "best": "sarthak@materialdepot.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "xPay",
+      "domain": "xpaycheckout.com",
+      "provider": "Google Workspace",
+      "mx": "SMTP.GOOGLE.com",
+      "catch_all": true,
+      "public_emails": [
+        "hello@xpaycheckout.com"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Aniket Gupta",
+          "best": "aniket@xpaycheckout.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Rakshit Bansal",
+          "best": "rakshit@xpaycheckout.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Optifye.ai",
+      "domain": "optifye.ai",
+      "provider": "Google Workspace",
+      "mx": "SMTP.GOOGLE.COM",
+      "catch_all": false,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Vivaan Baid",
+          "best": "vivaan@optifye.ai",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Kushal Mohta",
+          "best": "kushal@optifye.ai",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Aravolta",
+      "domain": "aravolta.com",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": false,
+      "public_emails": [
+        "hello@aravolta.com",
+        "margarita@aravolta.com",
+        "jack@aravolta.com"
+      ],
+      "pattern": "{first}",
+      "founders": [
+        {
+          "name": "Margarita Groisman",
+          "best": "margarita@aravolta.com",
+          "status": "public",
+          "confidence": 0.97
+        },
+        {
+          "name": "Jack Sutton",
+          "best": "jack@aravolta.com",
+          "status": "public",
+          "confidence": 0.97
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Cardboard",
+      "domain": "cardboard.ai",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "humans@cardboard.ai"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Saksham Aggarwal",
+          "best": "saksham@cardboard.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Ishan Sharma",
+          "best": "ishan@cardboard.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Explorex",
+      "domain": "explorex.co",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Mainak Sarkar",
+          "best": "mainak@explorex.co",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Pritam Khan",
+          "best": "pritam@explorex.co",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "RocketSDR",
+      "domain": "rocketsdr.ai",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "contact@rocketsdr.ai"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Ayush Pateria",
+          "best": "ayush@rocketsdr.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Keshav chouksey",
+          "best": "keshav@rocketsdr.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Kodo",
+      "domain": "kodo.com",
+      "provider": "Microsoft 365",
+      "mx": "kodo-com.mail.protection.outlook.com",
+      "catch_all": null,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Deepti Sanghi",
+          "best": "deepti@kodo.com",
+          "status": "unknown",
+          "confidence": 0.15
+        }
+      ],
+      "smtp_error": null,
+      "blocked": "5.7.1 Service unavailable, Client host [27.4.167.90] blocked using Spamhaus. To request removal from this list see https://www.spamhaus.org/query/ip/27.4.16"
+    },
+    {
+      "company": "FrontPage",
+      "domain": "front.page",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "contact@front.page"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Avijit Sharma",
+          "best": "avijit@front.page",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Coulomb AI",
+      "domain": "coulomb.ai",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "info@coulomb.ai"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Khushboo Shrivastava",
+          "best": "khushboo@coulomb.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Santanu Mondal",
+          "best": "santanu@coulomb.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "AlgoUniversity",
+      "domain": "algouniversity.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "support@algouniversity.com",
+        "admissions@algouniversity.com"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Manas Kumar Verma",
+          "best": "manas@algouniversity.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Swapnil Daga",
+          "best": "swapnil@algouniversity.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "MySivi",
+      "domain": "mysivi.ai",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Akshay Sanghai",
+          "best": "akshay@mysivi.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Shivam Gupta",
+          "best": "shivam@mysivi.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Anoop Jaiswal",
+          "best": "anoop@mysivi.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Fieldproxy",
+      "domain": "fieldproxy.ai",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": false,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Swaroop Vijayakumar",
+          "best": "swaroop@fieldproxy.ai",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Balakrishna Balasubramanian",
+          "best": null,
+          "status": "rejected",
+          "confidence": 0.02
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "SALT",
+      "domain": "salt.pe",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "contact@salt.pe",
+        "careers@salt.pe"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Ankit Parasher",
+          "best": "ankit@salt.pe",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Udita Pal",
+          "best": "udita@salt.pe",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Better Opinions",
+      "domain": "betteropinions.in",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "SAMAY JAIN",
+          "best": "samay@betteropinions.in",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Soumyajit Das",
+          "best": "soumyajit@betteropinions.in",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Raven",
+      "domain": "startraven.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Priyansh Srivastava",
+          "best": "priyansh@startraven.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Sriyansh Srivastava",
+          "best": "sriyansh@startraven.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Maya Labs",
+      "domain": "mayalabs.io",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "founders@mayalabs.io",
+        "humans@mayalabs.io"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Sibesh Kar",
+          "best": "sibesh@mayalabs.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Shubham Mishra",
+          "best": "shubham@mayalabs.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "CompUp",
+      "domain": "compup.io",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "shradha.vadhone@compup.io",
+        "support@compup.io"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Anurag Dixit",
+          "best": "anurag@compup.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Ramesh Konatham",
+          "best": "ramesh@compup.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Anshul Mishra",
+          "best": "anshul@compup.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Cone",
+      "domain": "getcone.io",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "hello@getcone.io"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Jahangir Mohammed",
+          "best": "jahangir@getcone.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Bharath Kumar Reddy",
+          "best": "bharath@getcone.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "DrDroid",
+      "domain": "drdroid.io",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Siddarth Jain",
+          "best": "siddarth@drdroid.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Dipesh Mittal",
+          "best": "dipesh@drdroid.io",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Floworks",
+      "domain": "floworks.ai",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "business@floworks.ai"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Sarthak Shrivastava",
+          "best": "sarthak@floworks.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Sudipta Biswas",
+          "best": "sudipta@floworks.ai",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Clueso",
+      "domain": "clueso.io",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": false,
+      "public_emails": [
+        "privacy@clueso.io"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Akash Anand",
+          "best": "akash@clueso.io",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Neel Balar",
+          "best": "neel@clueso.io",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Prajwal Prakash",
+          "best": "prajwal@clueso.io",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Retape",
+      "domain": "retape.ai",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "sahil@retape.ai"
+      ],
+      "pattern": "{first}",
+      "founders": [
+        {
+          "name": "Sahil Singla",
+          "best": "sahil@retape.ai",
+          "status": "public",
+          "confidence": 0.97
+        },
+        {
+          "name": "Ankit Goyal",
+          "best": "ankit@retape.ai",
+          "status": "catch_all",
+          "confidence": 0.6
+        },
+        {
+          "name": "Shubham Rana",
+          "best": "shubham@retape.ai",
+          "status": "catch_all",
+          "confidence": 0.6
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "CORE",
+      "domain": "getcore.me",
+      "provider": "Other",
+      "mx": "inbound-smtp.us-east-1.amazonaws.com",
+      "catch_all": null,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Manik Aggarwal",
+          "best": "manik@getcore.me",
+          "status": "unknown",
+          "confidence": 0.15
+        },
+        {
+          "name": "Manoj Koncha",
+          "best": "manoj@getcore.me",
+          "status": "unknown",
+          "confidence": 0.15
+        }
+      ],
+      "smtp_error": "connection closed by server",
+      "blocked": "5.7.1 IP address blacklisted by recipient"
+    },
+    {
+      "company": "Rowboat Labs",
+      "domain": "rowboatlabs.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Arjun Maheswaran",
+          "best": "arjun@rowboatlabs.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Ramnique Singh",
+          "best": "ramnique@rowboatlabs.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Adalat AI",
+      "domain": "adalat.ai",
+      "provider": "Google Workspace",
+      "mx": "smtp.google.com",
+      "catch_all": false,
+      "public_emails": [
+        "support@adalat.ai"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Utkarsh Saxena",
+          "best": "utkarsh@adalat.ai",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Arghya Bhattacharya",
+          "best": "arghya@adalat.ai",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "AccioJob",
+      "domain": "acciojob.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "contactus@acciojob.com"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Vishu Bansal",
+          "best": "vishu@acciojob.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Harsh Sharma",
+          "best": "harsh@acciojob.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Priyanshu Agarwal",
+          "best": "priyanshu@acciojob.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        },
+        {
+          "name": "Yashwardhan Burad",
+          "best": "yashwardhan@acciojob.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Morphle Labs",
+      "domain": "morphlelabs.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Rohit Hiwale",
+          "best": "rohit@morphlelabs.com",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Zuddl",
+      "domain": "zuddl.com",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": false,
+      "public_emails": [
+        "sales@zuddl.com"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Bharath Varma",
+          "best": "bharath@zuddl.com",
+          "status": "valid",
+          "confidence": 0.92
+        },
+        {
+          "name": "Vedha Sayyaparaju",
+          "best": "vedha@zuddl.com",
+          "status": "valid",
+          "confidence": 0.92
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Enerjazz",
+      "domain": "enerjazz.tech",
+      "provider": "Google Workspace",
+      "mx": "aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "founders@enerjazz.tech"
+      ],
+      "pattern": null,
+      "founders": [
+        {
+          "name": "Ravi Bharihoke",
+          "best": "ravi@enerjazz.tech",
+          "status": "catch_all",
+          "confidence": 0.4
+        }
+      ],
+      "smtp_error": null
+    },
+    {
+      "company": "Infer",
+      "domain": "infer.so",
+      "provider": "Google Workspace",
+      "mx": "alt1.aspmx.l.google.com",
+      "catch_all": true,
+      "public_emails": [
+        "vaibhav@infer.so"
+      ],
+      "pattern": "{first}",
+      "founders": [
+        {
+          "name": "Urvin Soneta",
+          "best": "urvin@infer.so",
+          "status": "catch_all",
+          "confidence": 0.6
+        },
+        {
+          "name": "Suneel Matham",
+          "best": "suneel@infer.so",
+          "status": "catch_all",
+          "confidence": 0.6
+        },
+        {
+          "name": "Vaibhav Saxena",
+          "best": "vaibhav@infer.so",
+          "status": "public",
+          "confidence": 0.97
+        }
+      ],
+      "smtp_error": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+Aarav Mehta
+aarav.sample@example.com | linkedin.com/in/aarav-sample | github.com/aarav-sample | Mumbai
+
+EDUCATION
+IIT Bombay, B.Tech Computer Science and Engineering, 2022 - 2026, CGPA 8.6
+
+EXPERIENCE
+Software Engineering Intern | Razorpay | May 2025 - Jul 2025
+- Built a reconciliation service in Go and PostgreSQL that cut manual payment checks by 40%.
+- Deployed services on Google Cloud with Docker and Kubernetes.
+Machine Learning Intern | Swiggy | Dec 2024 - Feb 2025
+- Developed a delivery-time model in Python and PyTorch, improving ETA accuracy by 12%.
+
+PROJECTS
+LedgerLens: an open source LLM agent that reads bank statements; 1,200+ GitHub stars.
+- Built with Python, FastAPI, React and RAG over FAISS.
+
+SKILLS
+Python, Go, TypeScript, React, Node.js, PostgreSQL, Docker, Kubernetes, PyTorch, LLM, RAG
+
+ACHIEVEMENTS
+Won Smart India Hackathon 2024 (fintech track) with a team of 4.

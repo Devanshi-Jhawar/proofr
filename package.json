@@ -1,0 +1,21 @@
+{
+  "name": "warmline",
+  "version": "1.0.0",
+  "description": "Cold-emailing tool for reaching founders of Indian startups: CV -> ranked founders -> grounded personalised emails -> tracking.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "data:companies": "node pipeline/01_fetch_companies.mjs",
+    "data:founders": "node pipeline/02_enrich_founders.mjs",
+    "data:build": "node pipeline/03_build_db.mjs",
+    "data:emails": "node pipeline/04_find_emails.mjs --limit 30",
+    "data": "npm run data:companies && npm run data:founders && npm run data:build && npm run data:emails",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  },
+  "license": "MIT"
+}

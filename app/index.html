@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Warmline · cold emails to Indian startup founders</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e8572a'/><path d='M8 11l8 6 8-6' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="brand">
+        <div class="logo"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 11l8 6 8-6" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></div>
+        <div><b>Warmline</b><span>Cold emails that start warm</span></div>
+      </div>
+      <nav id="steps">
+        <button data-view="background" class="step"><i>1</i><span>Add your background<small>CV + a few answers</small></span></button>
+        <button data-view="people" class="step"><i>2</i><span>Find the right people<small>Ranked founders</small></span></button>
+        <button data-view="emails" class="step"><i>3</i><span>Review &amp; send<small>Personalised drafts</small></span></button>
+        <button data-view="tracker" class="step"><i>4</i><span>Track outreach<small>Who, when, what next</small></span></button>
+        <div class="navsep"></div>
+        <button data-view="database" class="step alt"><i>DB</i><span>Startup database<small id="dbcount">India · founders · emails</small></span></button>
+      </nav>
+      <div class="sidefoot">
+        <div id="modeBadge" class="badge safe">Test mode: every email goes to you</div>
+        <div id="serverBadge" class="muted small"></div>
+      </div>
+    </aside>
+
+    <main id="main">
+      <!-- 1. BACKGROUND -->
+      <section id="view-background" class="view">
+        <header class="vh"><div><h1>Add your background</h1><p>Upload your CV. Warmline pulls out the facts it will use to match you with founders and write your emails. Everything stays in your browser.</p></div></header>
+        <div class="grid2">
+          <div class="card">
+            <label id="drop" class="drop">
+              <input type="file" id="cvFile" accept=".pdf,.txt,.md" hidden />
+              <div class="dropicon">⇪</div>
+              <b>Drop your CV here or click to upload</b>
+              <span>PDF or text · parsed locally with pdf.js</span>
+            </label>
+            <details class="paste"><summary>…or paste your CV / LinkedIn "About" text</summary>
+              <textarea id="cvText" rows="8" placeholder="Paste text here"></textarea>
+              <button class="btn ghost" id="parseText">Extract facts</button>
+            </details>
+            <div id="parseStatus" class="muted small"></div>
+          </div>
+          <div class="card">
+            <h3>A few answers</h3>
+            <div class="form">
+              <label>Your name<input id="f-name" /></label>
+              <label>Your email (test sends go here)<input id="f-email" type="email" /></label>
+              <label>What are you looking for?
+                <select id="f-target"><option value="engineering">Engineering / SWE / AI</option><option value="product">Product</option><option value="business">Growth / business</option><option value="design">Design</option></select>
+              </label>
+              <label>Role to ask about<input id="f-role" placeholder="e.g. software engineering internship" /></label>
+              <label class="span2">Links to include (portfolio / GitHub)<input id="f-links" placeholder="github.com/you · yoursite.com" /></label>
+              <label>Where did you grow up?<input id="f-home" placeholder="e.g. Kolkata" /></label>
+              <label>Which school did you go to?<input id="f-school" placeholder="e.g. DPS R.K. Puram" /></label>
+              <label class="span2">What do you spend real time on outside school or work?<input id="f-hobbies" placeholder="comma separated: chess, marathon running, quizzing, dance" /></label>
+            </div>
+            <h4>Spaces you're excited about</h4>
+            <div id="interestChips" class="chips selectable"></div>
+          </div>
+        </div>
+        <div class="card" id="factsCard" hidden>
+          <div class="row between"><h3>What we extracted <span class="muted small">(click × to drop, type to add)</span></h3><span id="factCount" class="pill"></span></div>
+          <div class="facts" id="facts"></div>
+          <div class="row end"><button class="btn primary" id="goPeople">Find the right people →</button></div>
+        </div>
+      </section>
+
+      <!-- 2. PEOPLE -->
+      <section id="view-people" class="view">
+        <header class="vh"><div><h1>Find the right people</h1><p id="peopleSub">Founders from your startup database, ranked by what you have in common.</p></div>
+          <button class="btn primary" id="draftSelected" disabled>Draft emails (0)</button></header>
+        <div class="toolbar">
+          <input id="q" placeholder="Search name, company, tag…" />
+          <select id="fDomain"><option value="">All spaces</option></select>
+          <label class="tog"><input type="checkbox" id="fHiring" /> Hiring only</label>
+          <label class="tog"><input type="checkbox" id="fShort" checked /> My shortlist only</label>
+          <label class="tog"><input type="checkbox" id="fEmail" /> Has verified email</label>
+          <label class="tog" style="margin-left:auto"><input type="checkbox" id="selAll" /> Select all shown</label>
+        </div>
+        <div id="peopleList" class="plist"></div>
+        <div id="selBar" class="selbar" hidden><span id="selN"></span><button class="btn" id="selClear">Clear selection</button><button class="btn brand" id="selGo">Draft emails →</button></div>
+      </section>
+
+      <!-- 3. EMAILS -->
+      <section id="view-emails" class="view">
+        <header class="vh"><div><h1>Review &amp; send</h1><p>Short emails built only from what you and each founder have in common. Edit anything, then send.</p></div>
+          <div class="row"><span id="llmBadge" class="pill muted"></span></div></header>
+        <div id="emailList"></div>
+      </section>
+
+      <!-- 4. TRACKER -->
+      <section id="view-tracker" class="view">
+        <header class="vh"><div><h1>Track outreach</h1><p>Who you contacted, when, and what happened next. Follow-ups are due 4 days after a send.</p></div>
+          <button class="btn ghost" id="exportCsv">Export CSV</button></header>
+        <div id="stats" class="stats"></div>
+        <div class="card flush"><table class="tbl" id="trackTbl"></table></div>
+      </section>
+
+      <!-- DATABASE -->
+      <section id="view-database" class="view">
+        <header class="vh"><div><h1>Startup database</h1><p id="dbSub"></p></div></header>
+        <div id="emailSummary" class="stats"></div>
+        <div class="toolbar"><input id="dq" placeholder="Search startups…" /><label class="tog"><input type="checkbox" id="dShort" checked /> Shortlist only</label></div>
+        <div class="card flush"><table class="tbl" id="dbTbl"></table></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- profile drawer -->
+  <div id="drawerBg" class="drawerbg" hidden></div>
+  <aside id="drawer" class="drawer" hidden></aside>
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

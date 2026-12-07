@@ -1,0 +1,7 @@
+node_modules/
+.env
+pipeline/raw/cache/
+pipeline/raw/*.log
+*.pdf
+.DS_Store
+.outbox.json
